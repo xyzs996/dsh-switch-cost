@@ -1,0 +1,10 @@
+# Mount the plugin. Both its registrations sit behind an injection on
+# `sessionProjections`, so composing this row in an assembly without the
+# projection registry adds nothing rather than adding a tool that would only
+# ever answer zero.
+- insert:
+    - id: switch-cost
+      name: dsh-switch-cost
+      config:
+        # How many alternative routes `switch_cost` returns, cheapest first.
+        alternatives: 8
